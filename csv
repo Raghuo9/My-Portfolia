@@ -1,0 +1,27 @@
+.services-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 3rem;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center; /* Center-align all content */
+}
+
+.heading {
+    grid-column: span 3; /* Make the heading span all columns */
+    font-size: 3.5rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 2rem; /* Add space below the heading */
+}
+
+
+.service-item {
+    background-color: #333333;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin: 10px;
+}
